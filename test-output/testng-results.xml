@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-05T10:43:46 IST" name="Alaska Trips Regression Suite 0502" finished-at="2026-02-05T10:44:03 IST" duration-ms="16339">
+    <groups>
+    </groups>
+    <test started-at="2026-02-05T10:43:46 IST" name="Winter Tours Test" finished-at="2026-02-05T10:43:54 IST" duration-ms="8116">
+      <class name="tests.WinterToursTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.WinterToursTest@459e9125]" started-at="2026-02-05T10:43:46 IST" name="setup" finished-at="2026-02-05T10:43:52 IST" duration-ms="5847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="winterToursTest()[pri:0, instance:tests.WinterToursTest@459e9125]" started-at="2026-02-05T10:43:52 IST" name="winterToursTest" finished-at="2026-02-05T10:43:54 IST" duration-ms="2040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- winterToursTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.WinterToursTest@459e9125]" started-at="2026-02-05T10:43:54 IST" name="teardown" finished-at="2026-02-05T10:43:54 IST" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.WinterToursTest -->
+    </test> <!-- Winter Tours Test -->
+    <test started-at="2026-02-05T10:43:55 IST" name="Summer Tours Test" finished-at="2026-02-05T10:44:03 IST" duration-ms="8189">
+      <class name="tests.SummerToursTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SummerToursTest@4e08711f]" started-at="2026-02-05T10:43:55 IST" name="setup" finished-at="2026-02-05T10:44:00 IST" duration-ms="5517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="winterToursTest()[pri:0, instance:tests.SummerToursTest@4e08711f]" started-at="2026-02-05T10:44:00 IST" name="winterToursTest" finished-at="2026-02-05T10:44:03 IST" duration-ms="2469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- winterToursTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SummerToursTest@4e08711f]" started-at="2026-02-05T10:44:03 IST" name="teardown" finished-at="2026-02-05T10:44:03 IST" duration-ms="199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.SummerToursTest -->
+    </test> <!-- Summer Tours Test -->
+  </suite> <!-- Alaska Trips Regression Suite 0502 -->
+</testng-results>
